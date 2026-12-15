@@ -7,4 +7,5 @@ module com.memoriagame {
 
     opens com.memoriagame to javafx.fxml;
     exports com.memoriagame;
+    exports com.memoriagame.modelo;
 }

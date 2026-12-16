@@ -10,4 +10,5 @@ module com.memoriagame {
     exports com.memoriagame.modelo;
     exports com.memoriagame.logica;
     exports com.memoriagame.persistencia;
+    exports com.memoriagame.pruebas;
 }

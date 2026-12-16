@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.memoriagame.controller.MenuController">
+   <children>
+      <ImageView fitHeight="600.0" fitWidth="800.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../image/menu_image.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="easybtn" onAction="#onFacil" layoutX="216.0" layoutY="368.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="369.0" styleClass="btn-instrucciones" stylesheets="@../style/menu.css" text="FACIL" />
+      <Button fx:id="mediumbtn" onAction="#onIntermedio" layoutX="216.0" layoutY="436.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="369.0" styleClass="btn-instrucciones" stylesheets="@../style/menu.css" text="INTERMEDIO" />
+      <Button fx:id="hardbtn" onAction="#onAvanzado" layoutX="216.0" layoutY="504.0" mnemonicParsing="false" prefHeight="59.0" prefWidth="369.0" styleClass="btn-instrucciones" stylesheets="@../style/menu.css" text="AVANZADO" />
+   </children>
+</AnchorPane>

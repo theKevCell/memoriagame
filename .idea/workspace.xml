@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9f1187f5-1bb9-4f35-82a8-c2adf723c59b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/memoriagame/MainClass.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/memoriagame/HelloApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/memoriagame/HelloController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/memoriagame/Launcher.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/memoriagame/hello-view.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/memoriagame/style/menu.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/memoriagame/style/menu.css" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;theKevCell&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/theKevCell/memoriagame.git&quot;,
+    &quot;accountId&quot;: &quot;3b8d267f-b43a-45a7-83cb-2861a2fee4b9&quot;
+  }
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="jdkForImporter" value="corretto-17" />
+      </MavenImportingSettings>
+    </option>
+  </component>
+  <component name="MavenRunner">
+    <option name="jreName" value="corretto-17" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="6.986134432659364E-18" />
+      <entry key="MS500" value="6.374056337428335E-4" />
+      <entry key="S2" value="0.26720948994941984" />
+      <entry key="S5" value="0.9403356525626368" />
+      <entry key="S10" value="1.6903915527130673" />
+      <entry key="S30" value="3.2668783028704893" />
+      <entry key="S60" value="4.216095552488035" />
+      <entry key="M2" value="4.950075621648137" />
+      <entry key="M5" value="5.630378322005441" />
+      <entry key="M10" value="6.074143139868823" />
+      <entry key="M15" value="6.301612377819136" />
+      <entry key="M30" value="6.599670340861632" />
+      <entry key="H1" value="6.784566987395487" />
+      <entry key="H2" value="6.888101992282073" />
+      <entry key="H4" value="6.942956194308542" />
+      <entry key="D1" value="6.990336254555186" />
+      <entry key="W1" value="6.9986155750633685" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000437649635145" />
+      <entry key="S2" value="1.0921374159027746" />
+      <entry key="S5" value="1.6279489801849691" />
+      <entry key="S10" value="2.458306183587994" />
+      <entry key="S30" value="4.725102154295585" />
+      <entry key="S60" value="7.173856221467377" />
+      <entry key="M2" value="9.683426939384498" />
+      <entry key="M5" value="12.110313745024301" />
+      <entry key="M10" value="13.297589431979523" />
+      <entry key="M15" value="13.786320028620908" />
+      <entry key="M30" value="14.346002316232251" />
+      <entry key="H1" value="14.659434137691878" />
+      <entry key="H2" value="14.826069970299255" />
+      <entry key="H4" value="14.91208895374089" />
+      <entry key="D1" value="14.985213742175874" />
+      <entry key="W1" value="14.997884345381877" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="5.3575320272014195E-6" />
+      <entry key="MS500" value="0.08875003765489689" />
+      <entry key="S2" value="0.854361386855022" />
+      <entry key="S5" value="2.214551678985161" />
+      <entry key="S10" value="3.850799993422104" />
+      <entry key="S30" value="7.769977101283171" />
+      <entry key="S60" value="11.21160549247685" />
+      <entry key="M2" value="14.509101642986003" />
+      <entry key="M5" value="17.677449267510898" />
+      <entry key="M10" value="19.33704469730531" />
+      <entry key="M15" value="20.06401410767175" />
+      <entry key="M30" value="20.93327736268337" />
+      <entry key="H1" value="21.437685355654438" />
+      <entry key="H2" value="21.710983231494815" />
+      <entry key="H4" value="21.8534428933798" />
+      <entry key="D1" value="21.97528184284893" />
+      <entry key="W1" value="21.996461585319278" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3NXKFgiepdlAwtAUR5ONQI1Jpr8" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Launcher.executor": "Run",
+    "Application.MainClass.executor": "Run",
+    "Application.PruebasBackend.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.47270307",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.ignored.files"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9f1187f5-1bb9-4f35-82a8-c2adf723c59b" name="Changes" comment="" />
+      <created>1797387875866</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797387875866</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

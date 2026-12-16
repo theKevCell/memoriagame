@@ -6,7 +6,7 @@
     );
 
     -fx-text-fill: white;
-    -fx-font-family: "Arial";
+    -fx-font-family: "Luckiest Guy";
     -fx-font-size: 25px;
     -fx-font-weight: bold;
 
@@ -43,12 +43,9 @@
     );
 
     -fx-text-fill: white;
-    -fx-font-family: "Arial";
+    -fx-font-family: "Luckiest Guy";
     -fx-font-size: 22px;
     -fx-font-weight: bold;
-
-    -fx-pref-width: 400px;
-    -fx-pref-height: 75px;
 
     -fx-background-radius: 35px;
     -fx-border-color: #8bbaff;
@@ -82,7 +79,7 @@
     );
 
     -fx-text-fill: white;
-    -fx-font-family: "Arial";
+    -fx-font-family: "Luckiest Guy";
     -fx-font-size: 22px;
     -fx-font-weight: bold;
 

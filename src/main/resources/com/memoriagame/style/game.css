@@ -1,0 +1,156 @@
+/* FONDO GENERAL */
+.game-root {
+    -fx-background-color: linear-gradient(
+            to bottom,
+            #06194f,
+            #073b91,
+            #07164c
+    );
+
+    -fx-font-family: "Luckiest Guy";
+}
+
+/* TITULO */
+.game-title {
+    -fx-text-fill: white;
+    -fx-font-size: 38px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, #00cfff, 12, 0.4, 0, 0);
+}
+
+/* BARRA SUPERIOR */
+.toolbar {
+    -fx-background-color: rgba(20, 75, 150, 0.8);
+    -fx-background-radius: 25px;
+    -fx-border-color: #56dfff;
+    -fx-border-radius: 25px;
+    -fx-border-width: 2px;
+    -fx-padding: 8px 24px;
+}
+
+.toolbar-label {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+/* COMBOBOX */
+.combo-box {
+    -fx-background-color: #102c68;
+    -fx-border-color: #61dfff;
+    -fx-border-radius: 18px;
+    -fx-background-radius: 18px;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* BOTONES DE ACCIONES */
+.action-button {
+    -fx-background-color: linear-gradient(
+            to bottom,
+            #12dfff,
+            #0879ed
+    );
+
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-background-radius: 25px;
+    -fx-border-color: #62edff;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+    -fx-padding: 8px 18px;
+    -fx-cursor: hand;
+}
+
+.action-button:hover {
+    -fx-background-color: #26cfff;
+    -fx-effect: dropshadow(
+            gaussian, #00dfff, 15, 0.5, 0, 0
+    );
+}
+
+/* ESTADISTICAS */
+.statistics {
+    -fx-background-color: rgba(20, 80, 160, 0.8);
+    -fx-background-radius: 25px;
+    -fx-border-color: #69dfff;
+    -fx-border-radius: 25px;
+    -fx-padding: 15px;
+}
+
+.statistics .label {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+/* BOTON DESHABILITADO */
+.action-button:disabled {
+    -fx-opacity: 0.45;
+}
+
+/* MENSAJE */
+.message-label {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-effect: dropshadow(gaussian, #00cfff, 8, 0.3, 0, 0);
+}
+
+/* TABLERO */
+.board-grid {
+    -fx-alignment: center;
+    -fx-padding: 4px;
+}
+
+/* BLOQUE OCULTO */
+.memory-card {
+    -fx-padding: 0;
+
+    -fx-background-color: linear-gradient(
+            to bottom right,
+            #168cff,
+            #0649c5
+    );
+
+    -fx-text-fill: white;
+
+    -fx-background-radius: 20px;
+    -fx-border-color: #55eaff;
+    -fx-border-width: 3px;
+    -fx-border-radius: 20px;
+
+    -fx-cursor: hand;
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+.memory-card:hover {
+    -fx-border-color: white;
+    -fx-effect: dropshadow(
+            gaussian, #00cfff, 15, 0.5, 0, 0
+    );
+}
+
+/* BLOQUE VOLTEADO */
+.memory-card.flipped {
+    -fx-background-color: #fff8ee;
+    -fx-text-fill: #ed28a8;
+    -fx-border-color: #ed55bd;
+}
+
+/* BLOQUE EMPAREJADO */
+.memory-card.matched {
+    -fx-background-color: #dffff0;
+    -fx-text-fill: #ffad00;
+    -fx-border-color: #00efa5;
+    -fx-opacity: 1;
+}
+
+/* LEYENDA */
+.legend .label {
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}

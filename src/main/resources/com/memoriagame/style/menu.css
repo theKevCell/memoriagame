@@ -1,0 +1,114 @@
+.btn-inicio {
+    -fx-background-color: linear-gradient(
+            to bottom,
+            #12d9ff,
+            #0788f5
+    );
+
+    -fx-text-fill: white;
+    -fx-font-family: "Arial";
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+
+    -fx-pref-width: 400px;
+    -fx-pref-height: 75px;
+
+    -fx-background-radius: 35px;
+    -fx-border-color: #35eaff;
+    -fx-border-width: 3px;
+    -fx-border-radius: 35px;
+
+    -fx-cursor: hand;
+}
+
+.btn-inicio:hover {
+    -fx-background-color: linear-gradient(
+            to bottom,
+            #42eaff,
+            #079fff
+    );
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(0, 220, 255, 0.8),
+            18, 0.4, 0, 0
+    );
+}
+
+.btn-instrucciones {
+    -fx-background-color: linear-gradient(
+            to bottom,
+            #172e60,
+            #0a1b43
+    );
+
+    -fx-text-fill: white;
+    -fx-font-family: "Arial";
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+
+    -fx-pref-width: 400px;
+    -fx-pref-height: 75px;
+
+    -fx-background-radius: 35px;
+    -fx-border-color: #8bbaff;
+    -fx-border-width: 3px;
+    -fx-border-radius: 35px;
+
+    -fx-cursor: hand;
+}
+
+.btn-instrucciones:hover {
+    -fx-background-color: linear-gradient(
+            to bottom,
+            #254b88,
+            #10285b
+    );
+
+    -fx-border-color: #35dfff;
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(50, 170, 255, 0.6),
+            15, 0.3, 0, 0
+    );
+}
+
+.btn-creditos {
+    -fx-background-color: linear-gradient(
+            to bottom,
+            #172e60,
+            #0a1b43
+    );
+
+    -fx-text-fill: white;
+    -fx-font-family: "Arial";
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+
+    -fx-pref-width: 400px;
+    -fx-pref-height: 75px;
+
+    -fx-background-radius: 35px;
+    -fx-border-color: #8bbaff;
+    -fx-border-width: 3px;
+    -fx-border-radius: 35px;
+
+    -fx-cursor: hand;
+}
+
+.btn-creditos:hover {
+    -fx-background-color: linear-gradient(
+            to bottom,
+            #254b88,
+            #10285b
+    );
+
+    -fx-border-color: #35dfff;
+
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(50, 170, 255, 0.6),
+            15, 0.3, 0, 0
+    );
+}
